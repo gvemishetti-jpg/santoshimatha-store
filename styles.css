@@ -1,0 +1,51 @@
+body{margin:0;font:15px/1.5 "Hind Guntur","Noto Sans Telugu",system-ui,sans-serif;color:#1d2b22;background:#fff}
+*{box-sizing:border-box}button,input,textarea{font:inherit;padding:8px 12px;border:1px solid #cfdcd2;border-radius:6px;background:#fff;color:inherit}
+button{cursor:pointer}.primary,[aria-pressed=true]{background:#12663f;color:#fff;border-color:#12663f}
+header{position:sticky;top:0;display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:12px 4%;background:#fff;border-bottom:3px solid #12663f}
+header strong{font-size:20px;color:#12663f}header small{display:block;font-size:12px;color:#5d6b62}header input{flex:1;min-width:180px}
+nav{display:flex;gap:8px;overflow-x:auto;padding:12px 4%}nav button{white-space:nowrap}
+main{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:14px;padding:12px 4%;min-height:60vh}
+article{display:flex;flex-direction:column;gap:4px;border:1px solid #e1eae3;border-radius:8px;padding:10px}article h3,article p{margin:0;font-size:15px}
+.pic{aspect-ratio:1;background:#f3f7f3}.pic img{width:100%;height:100%;object-fit:contain}
+.step{display:flex;gap:12px;align-items:center}.out{color:#a33}
+.cart{margin:0 4%;padding:16px;border:1px solid #12663f;border-radius:8px}.line{display:flex;justify-content:space-between;gap:8px;margin-bottom:8px}
+form{display:grid;gap:8px;max-width:420px}footer{padding:24px 4%;background:#0f3d28;color:#fff}
+
+.pic {
+  aspect-ratio: 1 / 1;
+  background: #f5f7f2;
+  border-radius: 10px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.pic img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background: linear-gradient(145deg, #f5f7ef, #e8f0e5);
+  color: #42644c;
+}
+
+.placeholder span {
+  font-size: 48px;
+}
+
+.placeholder small {
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
